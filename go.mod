@@ -1,9 +1,13 @@
 module example/project
 
-go 1.21.5
+go 1.23.0
+
 toolchain go1.23.7
 
-require github.com/tmc/langchaingo v0.1.7
+require (
+	github.com/gorilla/mux v1.8.1
+	github.com/tmc/langchaingo v0.1.7
+)
 
 require (
 	cloud.google.com/go/ai v0.3.0 // indirect
