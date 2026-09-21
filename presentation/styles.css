@@ -200,6 +200,21 @@ body {
   border-color: rgba(232, 93, 4, 0.55);
 }
 
+.pill--download {
+  text-decoration: none;
+  background: #fff;
+  color: var(--ink);
+  border-color: transparent;
+  font-weight: 700;
+}
+
+.pill--download:hover,
+.pill--download:focus-visible {
+  background: var(--foam);
+  outline: 2px solid var(--teal-bright);
+  outline-offset: 2px;
+}
+
 /* —— Journey —— */
 .journey {
   padding: 10mm 16mm 0;
